@@ -39,7 +39,7 @@ export const empresa = {
       cargo: "CEO e Desenvolvedor Full Stack ",
       foto: "/images/Arthur Rodrigues.jpg",
       alt: "Foto de Arthur Rodrigues",
-      descricao: "Fundador da TED System, começou desenvolvendo sistemas de gestão para comércios locais do interior do Nordeste."
+      descricao: "Fundador da Inova Tech Solutions, começou desenvolvendo sistemas de gestão para comércios locais do interior do Nordeste."
     },
     {
       nome: "Antônio Borges ",
@@ -53,7 +53,7 @@ export const empresa = {
       cargo: "Analista de Sistemas",
       foto: "/images/Moisés Urquiza.jpg",
       alt: "Foto de Moisés Urquiza ",
-      descricao: "Responsável por analisar as necessidades dos clientes, identificar problemas e propor soluções tecnológicas. Também auxilia no planejamento, na organização e na melhoria dos sistemas desenvolvidos pela empresa. ."
+      descricao: "Responsável por analisar as necessidades dos clientes, identificar problemas e propor soluções tecnológicas."
     },
     {
       nome: "Paulo Fernandes ",
