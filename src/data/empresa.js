@@ -46,7 +46,7 @@ export const empresa = {
       cargo: "Designer UI e UX ",
       foto: "/images/Antônio Borges.jpg",
       alt: "Foto de Antônio Borges",
-      descricao: "Especialista em desenvolvimento Full Stack, chegou para ampliar a capacidade de entrega da empresa."
+      descricao: "É o profissional responsável por projetar a aparência e a forma como as pessoas interagem com os nossos produtos digitais, como sites, aplicativos e sistemas."
     },
     {
       nome: "Moisés Urquiza ",
