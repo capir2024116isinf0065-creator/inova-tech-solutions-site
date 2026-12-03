@@ -27,10 +27,11 @@ export const empresa = {
     email: "contato@InovaTechSolutions.com ",
     telefone: "(86) 99923-2233 ",
     endereco: {
-      logradouro: "Rua das Palmeiras, 184 ",
+      logradouro: "Rua das Palmeiras, 184",
       bairro: "Novo Horizonte",
       cidadeEstado: "Piripiri, PI",
-      cep: "64260-000"
+      cep: "64260-000",
+      bairro: "Novo Horizonte"
     }
   },
   equipe: [

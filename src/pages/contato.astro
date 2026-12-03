@@ -20,12 +20,11 @@ import { empresa } from '../data/empresa.js';
         alt="Fachada da sede da Inova Tech Solutions em Piripiri, Piauí"
     />
 </div>
-
 			<div class="grid-contato">
 				<Cartao>
 					<h2>Nossa Sede</h2>
 					<address>
-						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
+						{empresa.contato.endereco.logradouro} {empresa.contato.endereco.complemento}<br/>
 						{empresa.contato.endereco.bairro}<br/>
 						{empresa.contato.endereco.cidadeEstado}<br/>
 						CEP: {empresa.contato.endereco.cep}
@@ -70,6 +69,11 @@ import { empresa } from '../data/empresa.js';
     overflow: hidden;
     border-radius: 16px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+	border: 2px solid var(--cor-borda);
+	border-radius: var(--borda-raio);
+	box-shadow: var(--sombra-cartao);
+	transition: transform 0.2s ease, box-shadow 0.2s ease,
+		border-color 0.2s ease;
 }
 
 	.imagem-sede img {
